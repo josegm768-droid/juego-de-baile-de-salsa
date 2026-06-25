@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Salsa Battle V4</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🥊 SALSA BATTLE MODE V4 🪩</h1>
+
+<audio id="music" loop>
+    <source src="tu-musica.mp3" type="audio/mp3">
+</audio>
+
+<div class="hud">
+    <button onclick="startBattle()">▶️ Start Battle</button>
+    <button onclick="attack()">💥 MOVE</button>
+</div>
+
+<div class="scores">
+    <div>YOU: <span id="p1">0</span></div>
+    <div>CPU: <span id="cpu">0</span></div>
+</div>
+
+<div id="combo">Combo x1</div>
+<div id="feedback"></div>
+
+<div id="arena">
+
+    <div id="lights"></div>
+
+    <div id="player">🕺</div>
+    <div id="enemy">💃</div>
+
+</div>
+
+</body>
+<script src="app.js"></script>
+</html>

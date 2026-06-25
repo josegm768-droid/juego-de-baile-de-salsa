@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salsa Dance Game - Menú Principal</title>
+    <style>
+        /* Reset de estilos básicos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Fondo animado con la esencia de una pista de baile */
+        body {
+            background: linear-gradient(135deg, #1e0034, #4d004d, #800040);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            overflow: hidden;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Contenedor principal del menú */
+        .menu-container {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem 4rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            max-width: 500px;
+            width: 90%;
+        }
+
+        /* Título del juego con efecto de neón */
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            color: #fff;
+            text-shadow: 0 0 10px #ff007f, 0 0 20px #ff007f, 0 0 40px #ff007f;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            color: #00ffff;
+            margin-bottom: 3rem;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            text-shadow: 0 0 10px #00ffff;
+        }
+
+        /* Estilos de los botones de opción */
+        .menu-options {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .btn-option {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            font-size: 1.25rem;
+            font-weight: 600;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #ff007f, #7928ca);
+            box-shadow: 0 4px 15px rgba(255, 0, 127, 0.3);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        /* Efectos al pasar el cursor (Hover) */
+        .btn-option:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(255, 0, 127, 0.6), 0 0 15px #00ffff;
+            border-color: #00ffff;
+        }
+
+        .btn-option:active {
+            transform: translateY(-1px);
+        }
+
+        /* Pequeño detalle decorativo inferior */
+        .footer-text {
+            margin-top: 3rem;
+            font-size: 0.8rem;
+            opacity: 0.5;
+            letter-spacing: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <h1>Salsa Beat</h1>
+        <div class="subtitle">¡Siente el Ritmo!</div>
+
+        <div class="menu-options">
+            <a href="./mod_solo/solo.html" class="btn-option">
+                🕺 Solo (Práctica)
+            </a>
+            
+            <a href="./mod_comput/comput.html" class="btn-option">
+                🤖 Vs. Computadora
+            </a>
+        </div>
+
+        <div class="footer-text">
+            Salsa Dance Game © 2026
+        </div>
+    </div>
+
+</body>
+</html>
