@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Salsa Club Game V3</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🪩 SALSA CLUB GAME V3 🔥</h1>
+
+<audio id="music" loop>
+    <source src="tu-musica.mp3" type="audio/mp3">
+</audio>
+
+<div class="hud">
+    <button onclick="startGame()">▶️ Start</button>
+    <button onclick="hit()">💥 Move</button>
+</div>
+
+<div id="score">Score: 0</div>
+<div id="feedback"></div>
+
+<div id="club">
+
+    <div id="lights"></div>
+
+    <div id="dancer">🕺</div>
+
+    <div id="floor">
+        👣 👣 👣 👣
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
